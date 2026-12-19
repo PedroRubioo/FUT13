@@ -1,9 +1,13 @@
 # FUT 13 — instalación y actualizaciones
 
+### ⬇ [Descargar FUT13_Launcher.exe (última versión)](https://github.com/PedroRubioo/FUT13/releases/latest/download/FUT13_Launcher.exe)
+
+Página de descarga con botón: **https://pedrorubioo.github.io/FUT13/**
+
 ## Para jugadores
 
-1. Descarga **FUT13_Launcher.exe** desde la [última release](../../releases/latest).
-2. Ejecútalo y elige una carpeta (por ejemplo `C:\Juegos\FUT13`). La primera vez descarga el juego completo (~6 GB).
+1. Descarga **[el launcher](https://github.com/PedroRubioo/FUT13/releases/latest/download/FUT13_Launcher.exe)** (~300 KB) desde la [última release](../../releases/latest).
+2. Ejecútalo y elige una carpeta (por ejemplo `C:\Juegos\FUT 13`). La primera vez descarga el juego completo (~6 GB).
 3. Al terminar se crea el acceso directo **FUT 13** en el escritorio.
 
 ## Actualizaciones
