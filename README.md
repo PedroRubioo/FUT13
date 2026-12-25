@@ -15,4 +15,4 @@ Página de descarga con botón: **https://ruanmx5.github.io/FUT13/**
 Abre siempre el juego desde ese acceso directo. El launcher comprueba si hay versión nueva,
 te avisa y descarga **solo los archivos que cambiaron**; no hay que reinstalar nada.
 
-Última versión publicada: **v0.42** (2026-12-24)
+Última versión publicada: **v0.43** (2026-12-24)
